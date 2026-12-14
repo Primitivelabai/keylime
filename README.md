@@ -53,3 +53,7 @@ Attack ideas, new algorithms and clearer words are all welcome. Start with [CONT
 ## Licence
 
 MIT. Made in Perth by primitive, as part of punnet playground.
+
+---
+
+<p align="center"><a href="https://github.com/Primitivelabai">primitive ai labs</a> · <a href="https://primitiveai.com.au/showcase">Project showcase</a> · <a href="https://primitiveai.com.au/science">Science</a></p>
